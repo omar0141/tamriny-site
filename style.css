@@ -1,0 +1,17 @@
+@font-face{font-family:Alexandria;src:url(Alexandria.ttf);font-weight:100 900;font-display:swap}
+:root{--blue:#1B3FB5;--ink:#141A2A;--ink2:#4A5568;--page:#F2F4F8;--line:#DDE1E8}
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:var(--ink);font:16.5px/1.9 Alexandria,-apple-system,"Segoe UI",Tahoma,sans-serif}
+main{max-width:720px;margin:0 auto;padding:36px 22px 80px}
+header{display:flex;align-items:center;gap:12px;margin-bottom:26px}
+header img{width:48px;height:48px;border-radius:12px}
+header a{color:var(--ink);font-weight:800;font-size:19px;text-decoration:none}
+h1{font-size:30px;line-height:1.4;margin:0 0 4px;font-weight:800}
+h2{font-size:19px;margin:34px 0 6px;font-weight:700}
+.date{color:var(--ink2);margin:0 0 26px}
+ul,ol{padding-inline-start:22px}li{margin:6px 0}
+a{color:var(--blue)}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0;padding:0;list-style:none}
+.links a{display:block;padding:12px 18px;border-radius:14px;background:var(--page);text-decoration:none;font-weight:600}
+section[lang=en]{direction:ltr;text-align:left;margin-top:60px;padding-top:30px;border-top:1px solid var(--line)}
+.duo{display:block;width:100%;max-width:420px;margin:0 auto 20px}
